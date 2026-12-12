@@ -22,3 +22,6 @@ main:
   - name: Book
     url: book/
     weight: 15  
+  - name: AIMD-L
+    url: https://aimd.jhu.edu/
+    weight: 16
