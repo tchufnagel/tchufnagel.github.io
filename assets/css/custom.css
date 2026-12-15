@@ -16,8 +16,12 @@ div.max-w-prose.grid:not(:has(> div:nth-child(2) a[href*="/publication_types/"])
 }
 
 /* Related publications list on project and tool pages (project-pubs shortcode) */
-.project-pubs h2 { font-size: 1em; font-weight: 700; margin-top: 2em; margin-bottom: 0.5em; }
+.project-pubs h2 { font-size: 1em; font-weight: 600; margin-top: 2em; margin-bottom: 0.5em; }
 .project-pubs .pub-list-item { font-size: 0.85em; line-height: 1.35; }
 
 /* Navbar menu hover on Heritage Blue header: JHU Spirit Blue */
 .nav-link:hover, .nav-dropdown-link:hover { color: #68ACE5; }
+
+/* Hopkins Slab is heavy at 700 (bold); cap all headings at 600 (semibold).
+   Unlayered, so it overrides the theme's Tailwind font-bold utilities. */
+h1, h2, h3, h4, h5, h6 { font-weight: 600; }

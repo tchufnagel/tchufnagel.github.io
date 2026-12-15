@@ -1,0 +1,16 @@
+{{- /* JHU brand fonts, loaded from University Communications-hosted files
+       (https://brand.jhu.edu/visual-identity/typography/webfonts/, JHED login required).
+       The theme's typography pack is set to "system" in params.yaml so that it makes no
+       Google Fonts requests; the rules below replace its font-family variables.
+       Headings and navigation: Hopkins Slab. Body: Work Sans. Code: system monospace (unchanged). */ -}}
+<link rel="preconnect" href="https://assets.jhu.edu" crossorigin>
+<link href="https://assets.jhu.edu/fonts/latest/hopkins-slab/hopkins-slab.css" rel="stylesheet">
+<link href="https://assets.jhu.edu/fonts/latest/work-sans/work-sans.css" rel="stylesheet">
+<style>
+  :root {
+    --hb-font-heading: "Hopkins Slab", tahoma, sans-serif;
+    --hb-font-nav: "Hopkins Slab", tahoma, sans-serif;
+    --hb-font-body: "Work Sans", tahoma, sans-serif;
+    --hb-font-family-sans: "Work Sans", tahoma, sans-serif;
+  }
+</style>

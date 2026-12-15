@@ -61,7 +61,7 @@ hugoblox:
   # ────────────────────────────────────────────────────────────────────────────
   typography:
     # Theme pack: name from data/fonts/
-    pack: "modern"
+    pack: "system"  # JHU fonts are loaded from assets.jhu.edu via layouts/_partials/hooks/head-end/jhu-fonts.html
 
   # ────────────────────────────────────────────────────────────────────────────
   # LAYOUT
