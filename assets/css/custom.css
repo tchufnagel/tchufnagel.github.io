@@ -25,3 +25,18 @@ div.max-w-prose.grid:not(:has(> div:nth-child(2) a[href*="/publication_types/"])
 /* Hopkins Slab is heavy at 700 (bold); cap all headings at 600 (semibold).
    Unlayered, so it overrides the theme's Tailwind font-bold utilities. */
 h1, h2, h3, h4, h5, h6 { font-weight: 600; }
+
+/* JHU brand: Whiting School of Engineering logo (official division logo).
+   Minimum width 190px; clear space around the logo, wider than the minimum (cap-H height)
+   before the "Hufnagel Group" text. No divider, so it does not read as a lock-up. */
+#site-header .navbar-brand { display: inline-flex; align-items: center; }
+#site-header .navbar-brand svg { width: 200px; height: auto; max-height: none; max-width: none; margin: 0.5rem 2rem 0.5rem 0; flex-shrink: 0; }
+.jhu-footer-logo { display: flex; justify-content: center; margin-bottom: 1.5rem; }
+.jhu-footer-logo img { width: 200px; height: auto; }
+.jhu-footer-logo .jhu-logo-dark { display: none; }
+html.dark .jhu-footer-logo .jhu-logo-light { display: none; }
+html.dark .jhu-footer-logo .jhu-logo-dark { display: block; }
+
+/* Theme block titles (e.g. "Featured publications", "News") are <div>s, not headings,
+   so they don't get the heading font. Match them to h1-h6. */
+.hbb-section div.mb-6.text-3xl.font-bold { font-family: var(--hb-font-heading); font-weight: 600; letter-spacing: var(--hb-font-tracking-heading); }

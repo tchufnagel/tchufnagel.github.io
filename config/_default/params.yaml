@@ -81,6 +81,8 @@ hugoblox:
   # ────────────────────────────────────────────────────────────────────────────
   header:
     enable: true
+    # Text shown next to the logo in the top bar (site name elsewhere stays "Hufnagel Group")
+    title: "Hufnagel Research Group"
     # Header style variant
     style: navbar # navbar | navbar-simple | minimal
     # Stick to top on scroll

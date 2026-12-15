@@ -1,10 +1,17 @@
 {{- /* Local override of Hugo Blox blox module site_footer.html (commit 61f41d3667f1).
-       Identical to the theme file except that the "Published with HugoBlox" attribution
-       block is removed, to comply with JHU web guidelines (no vendor links).
+       Identical to the theme file except that (1) the "Published with HugoBlox" attribution
+       block is removed (JHU guidelines: no vendor links) and (2) the official WSE logo is added.
        If the theme changes this file, re-copy it and remove the attribution again. */ -}}
 <footer class="container mx-auto flex flex-col justify-items-center text-sm leading-6 mt-24 mb-4 text-slate-700 dark:text-slate-200">
 
   {{ partial "functions/get_hook" (dict "hook" "footer-start" "context" .) }}
+
+  {{/* JHU brand requirement: official logo in the footer (Whiting School of Engineering division logo).
+       Heritage Blue version on the light footer; white version (assets/media/logo.svg, also used in the header) in dark mode. */}}
+  <div class="jhu-footer-logo">
+    {{- with resources.Get "media/wse-logo-blue.svg" }}<img class="jhu-logo-light" src="{{ .RelPermalink }}" alt="Johns Hopkins Whiting School of Engineering" width="200">{{ end -}}
+    {{- with resources.Get "media/logo.svg" }}<img class="jhu-logo-dark" src="{{ .RelPermalink }}" alt="Johns Hopkins Whiting School of Engineering" width="200">{{ end -}}
+  </div>
 
   {{/* Load footer block */}}
   {{- $footer_config := site.Params.hugoblox.footer | default dict -}}
