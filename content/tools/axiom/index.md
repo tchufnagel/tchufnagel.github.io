@@ -61,10 +61,10 @@ But there is another source of contrast due not to absorption but by the deflect
 
 XPCI requires a coherent source of x-rays, because coherency makes it possible for small differences in x-ray phase to translated into differences in intensity that can be seen on the x-ray detector. AXIOM was specifically designed with this in mind, and has several features that make it ideal for laboratory XPCI:
 
-- A [liquid anode x-ray source](https://www.excillum.com/products/metaljet/metaljet-e1/) producing a small yet bright x-ray spot. This source, the brightest for its spot size outside of a synchrotron facility, provides the coherent x-rays required for XPCI.
+- A liquid anode x-ray source producing a small yet bright x-ray spot. This source, the brightest for its spot size outside of a synchrotron facility, provides the coherent x-rays required for XPCI.
 - Two detectors:
   - A Varex flat panel detector providing a large field of view;
-  - A [BrillianSe amorphous selenium direct x-ray detector](https://kaimaging.com/x-ray-imaging-solutions-industry-research/high-resolution-x-ray-detector/), providing high sensitivity and very small pixel size (8 µm) for high-resolution phase-contrast imaging;
+  - A BrillianSe amorphous selenium direct x-ray detector, providing high sensitivity and very small pixel size (8 µm) for high-resolution phase-contrast imaging;
   - A long chamber (nearly 4 m) providing flexibility in setting up imaging conditions to vary the phase contrast and magnification of the images; and
   - A Deben loading stage for *in situ* studies of deformation and fracture processes in materials under load.
  

@@ -37,7 +37,7 @@ hugoblox:
     pack: "default"
     # Optional: Override theme pack colors
     colors:
-      primary: "68ACE5" # JHU Spirit Blue
+      primary: "002D72" # JHU Heritage Blue
       secondary: "F1C400" # JHU Gold
       neutral: "" # Affects gray utilities (text-gray-*, bg-gray-*)
     # Optional: Mode-specific color overrides
@@ -106,8 +106,10 @@ hugoblox:
     # Footer style variant
     style: minimal # minimal | columns | centered
     language_switcher: true
-    # Custom footer text (HTML supported)
-    text: ""
+    # Custom footer text (Markdown; raw HTML is not rendered)
+    text: |-
+      [Privacy Statement](https://it.johnshopkins.edu/policies/privacystatement)\
+      Johns Hopkins University does not control, endorse, or approve websites outside of the university.
 
   # ────────────────────────────────────────────────────────────────────────────
   # COPYRIGHT

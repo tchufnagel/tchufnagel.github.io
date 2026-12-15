@@ -34,16 +34,16 @@ bio: |
 #    url: https://hemi.jhu.edu/caimee/
     
 links:
-  - icon: at-symbol
+  - icon: fa/envelope
     url: mailto:hufnagel@jhu.edu
     label: E-mail Me
-  - icon: brands/github
+  - icon: fa/github
     url: https://github.com/tchufnagel
-  - icon: brands/linkedin
+  - icon: fa/linkedin
     url: https://www.linkedin.com/in/todd-hufnagel/
-  - icon: academicons/google-scholar
+  - icon: fa/google-scholar
     url: https://scholar.google.com/citations?user=0ZkuQSEAAAAJfind
-  - icon: academicons/orcid
+  - icon: fa/orcid
     url: https://orcid.org/0000-0002-6373-9377
 
 interests:
@@ -62,7 +62,7 @@ education:
     button:
       text: Download dissertation
       url: /resume.pdf
-      icon: hero/arrow-down-tray
+      icon: fa/download
   - degree: BS Metallurgical Engineering
     institution: Michigan Tech
     start: 1984
@@ -77,7 +77,7 @@ experience:
     button:
       text: View portfolio
       url: /
-      icon: hero/arrow-down-tray
+      icon: fa/download
   - role: Director, Artificial Intelligence for Materials Design Laboratory (AIMD-L)
     org: Johns Hopkins University
     start: 2024

@@ -20,16 +20,16 @@ bio: |
    
 
 links:
-  - icon: at-symbol
+  - icon: fa/envelope
     url: mailto:jdalip1@jhu.edu
     label: E-mail Me
-#  - icon: brands/github
+#  - icon: fa/github
 #    url: https://github.com/example
-  - icon: brands/linkedin
+  - icon: fa/linkedin
     url: https://www.linkedin.com/in/jeevandalip1/
-  - icon: academicons/google-scholar
+  - icon: fa/google-scholar
     url: https://scholar.google.com/citations?hl=en&user=d2nAkGgAAAAJ
-#  - icon: academicons/orcid
+#  - icon: fa/orcid
 #    url: https://orcid.org/0000-0002-6373-9377
 
 
