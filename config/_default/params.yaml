@@ -37,8 +37,8 @@ hugoblox:
     pack: "default"
     # Optional: Override theme pack colors
     colors:
-      primary: "002D72" # JHU Heritage Blue
-      secondary: "F1C400" # JHU Gold
+      primary: "#002D72" # JHU Heritage Blue
+      secondary: "#F1C400" # JHU Gold
       neutral: "" # Affects gray utilities (text-gray-*, bg-gray-*)
     # Optional: Mode-specific color overrides
     colors_light: {}
