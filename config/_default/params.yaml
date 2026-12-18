@@ -15,7 +15,7 @@ hugoblox:
     # Site name - shown in navbar, footer, copyright, and browser title by default
     name: "Hufnagel Group"
     # Legal entity for copyright notices (defaults to name if not set)
-    organization: ""
+    organization: "Todd Hufnagel"
     # Schema.org type for structured data
     type: person # person | organization | local_business
     # Short tagline displayed on your site
@@ -110,8 +110,7 @@ hugoblox:
     language_switcher: true
     # Custom footer text (Markdown; raw HTML is not rendered)
     text: |-
-      [Privacy Statement](https://it.johnshopkins.edu/policies/privacystatement)\
-      Johns Hopkins University does not control, endorse, or approve websites outside of the university.
+      [Privacy Statement](https://it.johnshopkins.edu/policies/privacystatement)
 
   # ────────────────────────────────────────────────────────────────────────────
   # COPYRIGHT
